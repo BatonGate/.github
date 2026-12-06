@@ -21,4 +21,48 @@ clients connect to it in place of an `hbbs`/`hbbr` pair.
   upgrades of the centre and relay nodes from the console, and migration
   from an existing `hbbs`.
 
+## Console
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/overview-dark.png">
+  <img src="images/overview-light.png" alt="The overview: relays, inter-relay links, service areas and active sessions on the map.">
+</picture>
+
+The overview: relays, inter-relay links, service areas and active sessions on the map.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/session-dark.png">
+  <img src="images/session-light.png" alt="A two-relay session: each leg's measured round-trip time, compared with the best single relay.">
+</picture>
+
+A two-relay session: each leg's measured round-trip time, compared with the best single relay.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/relay-dark.png">
+  <img src="images/relay-light.png" alt="A relay node: its connections, settings and measured links to the other relays.">
+</picture>
+
+A relay node: its connections, settings and measured links to the other relays.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/routes-dark.png">
+  <img src="images/routes-light.png" alt="Relay routes: how each relay reaches each other relay.">
+</picture>
+
+Relay routes: how each relay reaches each other relay.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/pairs-dark.png">
+  <img src="images/pairs-light.png" alt="Peer-to-peer or relay only, by the countries of the two peers.">
+</picture>
+
+Peer-to-peer or relay only, by the countries of the two peers.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/roles-dark.png">
+  <img src="images/roles-light.png" alt="Roles and permissions.">
+</picture>
+
+Roles and permissions.
+
 BatonGate is under active development; its source is not public yet.
